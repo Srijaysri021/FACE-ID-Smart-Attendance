@@ -48,3 +48,7 @@ If you like this project, give it a star!
 ---
 
 Built with Python ❤️
+
+## 📸 Dashboard Preview
+
+![FACE ID Dashboard](screenshots/dashboard.png)
