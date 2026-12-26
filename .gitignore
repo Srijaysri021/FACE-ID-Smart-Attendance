@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+venv/
+.env
+dataset/
+models/
+reports/
+*.db
+*.csv
+*.pkl
+*.yml
+*.jpg
+*.jpeg
+*.png
+!screenshots/dashboard.png
